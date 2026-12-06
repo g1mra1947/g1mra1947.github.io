@@ -9,12 +9,6 @@ headlineEvents{
 }
 
 homePageEvents{
-^eventDate{14 November 2026} 
-^eventMO{Yorkshire Group running day}{Drax Power Station Social Club ^postcode{YO8}{8PJ}^nl^g1mail{yorkshire-group}}{Ridings track 09:00-15.00; bar meals available}
-
-^eventDate{5 December 2026} 
-^eventMO{Yorkshire Group Christmas running day}{Drax Power Station Social Club ^postcode{YO8}{8PJ}^nl^g1mail{yorkshire-group}}{Ridings track 09:00-15.00; bar meals available}
-
 
 ^eventDate{13 December 2026}
 ^eventMO{Midland Group Christmas running day}{Penkridge Peace Memorial Hall ^postcode{ST19}{5AP}^nl^g1mail{midland-group}}{Thompson Halt track 09:00-16.00; £5 entry + £5 runners; Christmas buffet; tea and coffee all day}
@@ -592,6 +586,12 @@ Society stands, Playmobil for the children and others; refreshments available}
 
 ^eventDate{7 November 2026} 
 ^event{^link{G1MRA Autumn show and AGM}{AGM^us^lang.html}}{British Motor Museum, Gaydon ^postcode{CV35}{0BJ} Open to public 10.00-16.00, £10.00 entry for public; £8.00 entry for G1MRA members.^nl^g1mail{eventsmanagement}}{Running track, Society stands, extensive trade support; click ^link{here}{AGM^us^lang.html} for full details.^nl  Catering and free parking on site.}
+
+^eventDate{14 November 2026} 
+^eventMO{Yorkshire Group running day}{Drax Power Station Social Club ^postcode{YO8}{8PJ}^nl^g1mail{yorkshire-group}}{Ridings track 09:00-15.00; bar meals available}
+
+^eventDate{5 December 2026} 
+^eventMO{Yorkshire Group Christmas running day}{Drax Power Station Social Club ^postcode{YO8}{8PJ}^nl^g1mail{yorkshire-group}}{Ridings track 09:00-15.00; bar meals available}
 
 
 }
