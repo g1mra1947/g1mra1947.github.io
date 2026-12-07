@@ -13,11 +13,19 @@ homePageEvents{
 ^eventDate{13 December 2026}
 ^eventMO{Midland Group Christmas running day}{Penkridge Peace Memorial Hall ^postcode{ST19}{5AP}^nl^g1mail{midland-group}}{Thompson Halt track 09:00-16.00; £5 entry + £5 runners; Christmas buffet; tea and coffee all day}
 
+^eventDate{9 January 2027}
+^eventMO{Wiggertal Gauge 1 get-together}{Langnau bei Reiden, Switzerland}{Doors open at 10.00. Trains run from 11.00 until about 17.00. Places are limited to 25 guests. To book, please email ^mail{edwin.burkhardt@bluewin.ch}}
+
 ^eventDate{10 January 2027}
 ^eventMO{Midland Group running day}{Penkridge Peace Memorial Hall ^postcode{ST19}{5AP}^nl^g1mail{midland-group}}{Thompson Halt track 09:00-16.00; £5 entry + £5 runners; bacon or sausage baps 11.30-13.00; tea and coffee all day}
 
 ^eventDate{14 February 2027}
 ^eventMO{Midland Group running day}{Penkridge Peace Memorial Hall ^postcode{ST19}{5AP}^nl^g1mail{midland-group}}{Thompson Halt track 09:00-16.00; £5 entry + £5 runners; bacon or sausage baps 11.30-13.00; tea and coffee all day}
+
+^eventDate{23–24 January 2027}
+^event{G1MRA France running weekend – Aux bons souvenirs des amis}{Salle des fêtes, 1 Grande Rue, 45480 Erceville, France}{A live steam weekend on the G1MRA France modular layout, in the village where it was first built. Visitors welcome. Free admission.
+Saturday 09.00–18.00. Sunday from 09.00 until 17.00.
+}
 
 ^eventDate{27-28 February 2027}
 ^event{Midlands Garden Rail Show}{Warwickshire Event Centre ^postcode{CV31}{1FE}^nl^g1mail{midland-group}}{Carding Road track}
@@ -25,6 +33,9 @@ homePageEvents{
 } // end current events
 
 futureEvents{
+^eventDate{13–14 March 2027}
+^event{Live Steam Up Show III}{Palais des Bonbons et du Nougat, 100 route de Valence, 26200 Montélimar, France}{Gauge 1 live steam on the G1MRA France modular layout. Open 10.00–18.30 both days. To take part, please email Catherine Trocherie at ^mail{catherine.trocherie@orange.fr}}
+
 ^eventDate{14 March 2027}
 ^eventMO{Midland Group running day}{Penkridge Peace Memorial Hall ^postcode{ST19}{5AP}^nl^g1mail{midland-group}}{Thompson Halt track 09:00-16.00; £5 entry + £5 runners; bacon or sausage baps 11.30-13.00; tea and coffee all day}
 
@@ -34,9 +45,15 @@ futureEvents{
 ^eventDate{17-18 April 2027}
 ^event{^link{G1MRA 80th anniversary Spring Show}{Spring^us^lang.html}}{Statfold Country Park ^postcode{B79}{0BU}}{Running track, Society stands, extensive trade support; click ^link{here}{Spring^us^lang.html} for full details.^nl  Catering and free parking on site.}
 
+^eventDate{12–13 June 2027}
+^event{^link{TrainExpo.ch – Gauge 0 and Gauge 1 Exhibition}{https://trainexpo.ch/}}{Stadthalle Bülach, Allmendstrasse 8, 8180 Bülach, Switzerland}{For its third appearance at TrainExpo.ch, the G1MRA Swiss Group plans to bring live steam, Gauge 1 models and the Kids’ Corner together in a shared exhibition area.
+Saturday 09.00–17.00. Sunday 09.00–16.00.}
+
 ^eventDate{10 July 2027} 
 ^event{^link{Gauge One North}{G1North^us^lang.html}}{Bakewell Agricultural Business Centre ^postcode{DE45}{1AH} Open to public 10.00-16.00, £8 entry. ^nl^g1mail{yorkshire-group}}{Running track, Society stands, extensive trade support; click ^link{here}{G1North^us^lang.html} for full details. ^nl Catering and (paid) parking on site.}
 
+^eventDate{5-7 November 2027}
+^event{^link{Great Sothern Steamup}{greatsouthernsteamup.com}}{Gembrook, Victoria, Australia}{Pre-registration required; no tickets on the day.}
 
 } // end future events	
 
