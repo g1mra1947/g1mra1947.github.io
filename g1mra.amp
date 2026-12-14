@@ -67,7 +67,7 @@ caption(txt){alt="^txt" title="^txt"}
 (* Events *)
 eventDate(date){^h2{^date}}
 event(title location text){^bf{^title}^nl^location^nl^em{^text}^hrule}
-eventMO(title location text){^bf{^title (G1MRA members only)}^nl^location^nl^em{^text}^hrule}
+eventMO(title location text){^bf{^title^nl(G1MRA members only)}^nl^location^nl^em{^text}^hrule}
 
 (* Groups *)
 groupWeb(name email web){
