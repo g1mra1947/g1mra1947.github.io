@@ -16,20 +16,16 @@ homePageEvents{
 ^eventDate{10 January 2027}
 ^eventMO{Midland Group running day}{Penkridge Peace Memorial Hall ^postcode{ST19}{5AP}^nl^g1mail{midland-group}}{Thompson Halt track 09:00-16.00; £5 entry + £5 runners; bacon or sausage baps 11.30-13.00; tea and coffee all day}
 
-^eventDate{14 February 2027}
-^eventMO{Midland Group running day}{Penkridge Peace Memorial Hall ^postcode{ST19}{5AP}^nl^g1mail{midland-group}}{Thompson Halt track 09:00-16.00; £5 entry + £5 runners; bacon or sausage baps 11.30-13.00; tea and coffee all day}
-
 ^eventDate{23–24 January 2027}
 ^event{G1MRA France running weekend – Aux bons souvenirs des amis}{Salle des fêtes, 1 Grande Rue, 45480 Erceville, France}{A live steam weekend on the G1MRA France modular layout, in the village where it was first built. Visitors welcome. Free admission.
-Saturday 09.00–18.00. Sunday from 09.00 until 17.00.
-}
+Saturday 09.00–18.00. Sunday from 09.00 until 17.00.}
+
+^eventDate{14 February 2027}
+^eventMO{Midland Group running day}{Penkridge Peace Memorial Hall ^postcode{ST19}{5AP}^nl^g1mail{midland-group}}{Thompson Halt track 09:00-16.00; £5 entry + £5 runners; bacon or sausage baps 11.30-13.00; tea and coffee all day}
 
 ^eventDate{27-28 February 2027}
 ^event{Midlands Garden Rail Show}{Warwickshire Event Centre ^postcode{CV31}{1FE}^nl^g1mail{midland-group}}{Carding Road track}
 
-} // end current events
-
-futureEvents{
 ^eventDate{13–14 March 2027}
 ^event{Live Steam Up Show III}{Palais des Bonbons et du Nougat, 100 route de Valence, 26200 Montélimar, France}{Gauge 1 live steam on the G1MRA France modular layout. Open 10.00–18.30 both days. To take part, please email Catherine Trocherie at ^mail{catherine.trocherie@orange.fr}}
 
@@ -39,6 +35,9 @@ futureEvents{
 ^eventDate{20-21 March 2027}
 ^event{London Festival of Railway Modelling}{Alexandra Palace ^postcode{N22}{7AY}^nl^g1mail{east-anglia-group}}{Anglia Roads track}
 
+} // end current events
+
+futureEvents{
 ^eventDate{17-18 April 2027}
 ^event{^link{G1MRA 80th anniversary Spring Show}{Spring^us^lang.html}}{Statfold Country Park ^postcode{B79}{0BU}}{Running track, Society stands, extensive trade support; click ^link{here}{Spring^us^lang.html} for full details.^nl  Catering and free parking on site.}
 
@@ -51,6 +50,9 @@ Saturday 09.00–17.00. Sunday 09.00–16.00.}
 
 ^eventDate{5-7 November 2027}
 ^event{^link{Great Sothern Steamup}{greatsouthernsteamup.com}}{Gembrook, Victoria, Australia}{Pre-registration required; no tickets on the day.}
+
+^eventDate{6 November 2027}
+^event{North West Group annual exhibition}{Nazareth Unitarian Church,Church St,Padiham ^postcode{BB12}{8JH}^nl^g1mail{northwest-group}}{Withnell Junction}
 
 } // end future events	
 
